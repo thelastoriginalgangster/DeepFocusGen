@@ -1,2 +1,2 @@
-# followup-dashboard-releases
-Installers for the Follow-up Dashboard for Windows
+# DeepFocus Windows Release
+Installers for DeepFocus for Windows
