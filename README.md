@@ -1,2 +1,2 @@
 # DeepFocus Windows Release
-Installers for DeepFocus for Windows
+Installers for DeepFocus for Windows and Mac
